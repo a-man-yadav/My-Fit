@@ -1,0 +1,9 @@
+aKQq9Y000wCrSiik == password
+
+mongodb+srv://my_fit_db:aKQq9Y000wCrSiik@myfit.efufjds.mongodb.net/?retryWrites=true&w=majority&appName=myfit
+
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YjQ5YjY5NmMxOWVlOWE2YWE4NTI1OSIsImlhdCI6MTc1Njc0NjQyOCwiZXhwIjoxNzU3MzUxMjI4fQ.zkGNpJJb0IBKqQlSWGoNVi40IrhnV6LNiijZXlgYET0
+
+asdfgh@3456A
